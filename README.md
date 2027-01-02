@@ -78,7 +78,7 @@ Follow these steps to run the application on your computer.
 
 **Step 1:** Download or clone the project repository from GitHub.
 
-git clone https://github.com/YOUR-USERNAME/TodoApplication.git
+git clone https://github.com/rbtammar/todo-app/
 
 **Step 2:** Open the downloaded project folder.
 
