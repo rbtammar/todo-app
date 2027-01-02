@@ -58,12 +58,9 @@ GitHub  Hosting and sharing the project repository
 The project is organized into the following files and folders:
 
 todo_app/
-│
-├── index.html
-│
-├── style.css
-│
-├── README.md
+── index.html
+── style.css
+── README.md
 
 
 ### File Description
