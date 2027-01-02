@@ -213,3 +213,34 @@ button {
 .completed {
     background-color: #e9ecef;
 }
+
+/* Responsive web app for Tablets and Small Screens */
+
+/* For Tablets and Small Screens */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .task-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .task-form input,
+    .task-form select,
+    .task-form button {
+        width: 100%;
+    }
+
+    .task {
+        flex-wrap: wrap;
+    }
+
+}
