@@ -146,3 +146,70 @@ button {
     color: #555;
 }
 
+
+/* Setting Green, Yellow & Red colors for Priority  */
+
+.priority {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Low Priority - Green */
+
+.low {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+/* Medium Priority - Yellow */
+
+.medium {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+/* High Priority - Red */
+
+.high {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+
+/* Coloring to Edit and Delete buttons */
+
+.edit-btn {
+    background-color: orange;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: darkorange;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #bd2130;
+}
+
+
+/* Setting line-through & coloring style to completed task */
+
+/* Line through completed task title */
+
+.completed .task-title {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Completed task background */
+
+.completed {
+    background-color: #e9ecef;
+}
