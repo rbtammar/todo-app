@@ -86,3 +86,63 @@ button {
     background-color: #218838;
 }
 
+/* Setting CSS for Filter Buttons  */
+
+.filters {
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background-color: #007bff;
+    color: white;
+    margin-right: 5px;
+}
+
+.filter-btn:hover {
+    background-color: #0056b3;
+}
+
+/* CSS styling of Task List  */
+
+.task {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    background-color: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 12px;
+
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+}
+
+.task-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+}
+
+.task-info input {
+    width: 17px;
+    height: 17px;
+}
+
+.task-title {
+    color: #333;
+    font-size: 14px;
+}
+
+.task-details {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.due-date {
+    font-size: 13px;
+    color: #555;
+}
+
